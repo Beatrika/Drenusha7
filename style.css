@@ -1,0 +1,30 @@
+body{
+    background-color: dodgerblue;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.main{
+    background-color: white;
+    margin: auto;
+    margin-top: 30px;
+    width: 980px;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 16px;
+}
+
+h1{
+    margin-top: 0;
+}
+
+a{
+    background-color: dodgerblue;
+    padding: 4px 20px;
+    border-radius: 16px;
+    color: white;
+    text-decoration: none;
+}
+img{
+    width: 100%;
+    border-radius: 16px;
+}
